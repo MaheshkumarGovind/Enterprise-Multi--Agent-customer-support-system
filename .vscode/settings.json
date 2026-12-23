@@ -1,4 +1,25 @@
 {
     "python-envs.defaultEnvManager": "ms-python.python:conda",
+<<<<<<< HEAD
     "python-envs.defaultPackageManager": "ms-python.python:conda"
+=======
+    "python-envs.defaultPackageManager": "ms-python.python:conda",
+    "sqltools.connections": [
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true
+                }
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "dpg-dcd3irsipgvc73a4nnd0-a.virginia-postgres.render.com",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "Render PostgreSQL",
+            "database": "enterprise_agents_lkg8",
+            "username": "enterprise_user"
+        }
+    ]
+>>>>>>> 4e8619e6b77487b112e7b1a1e8dba40170085955
 }

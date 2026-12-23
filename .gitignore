@@ -3,6 +3,21 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+@"
+.venv/
+bedrock_multi_agent_env/
+venv/
+.env
+__pycache__/
+*.pyc
+"@ | Out-File -Encoding utf8 .gitignore
+
+=======
+>>>>>>> origin/main
+>>>>>>> 4e8619e6b77487b112e7b1a1e8dba40170085955
 # C extensions
 *.so
 
